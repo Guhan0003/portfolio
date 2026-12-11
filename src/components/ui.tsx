@@ -19,10 +19,10 @@ export function Reveal({ children, delay = 0, className = "" }: { children: Reac
 
 export function SectionHead({ plate, title, kicker }: { plate: string; title: ReactNode; kicker?: string }) {
   return (
-    <Reveal className="mb-16 max-w-3xl">
-      <p className="mb-5 font-mono text-xs tracking-[0.2em] text-signal uppercase">{plate}</p>
-      <h2 className="font-serif text-[clamp(2.6rem,6vw,5.2rem)] leading-[0.95] tracking-tight">{title}</h2>
-      {kicker && <p className="mt-6 max-w-xl text-lg text-mute">{kicker}</p>}
+    <Reveal className="mb-10 max-w-3xl">
+      <p className="mb-4 font-mono text-xs tracking-[0.2em] text-signal uppercase">{plate}</p>
+      <h2 className="font-serif text-[clamp(1.8rem,3.4vw,2.8rem)] leading-[1.1] tracking-tight">{title}</h2>
+      {kicker && <p className="mt-4 max-w-xl text-base text-mute md:text-lg">{kicker}</p>}
     </Reveal>
   );
 }

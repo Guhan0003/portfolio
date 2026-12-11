@@ -36,7 +36,7 @@ Search the code for `TODO`. Currently:
 - [x] ~~Elimai quote~~ approved by the CTO
 - [ ] **Domain**: update the fallback in `astro.config.mjs` and the sitemap line in `public/robots.txt`
 - [ ] **Social preview image**: add `public/og.png` (1200×630) and an `og:image` tag in `index.astro`
-- [ ] **Contact form key** (so messages go straight to your inbox): get a free access key at web3forms.com (enter your email, they send the key), then in Cloudflare → your Worker → Settings → Build → Variables add `PUBLIC_WEB3FORMS_KEY` = the key, and trigger a rebuild. Until then the form falls back to opening the visitor's email app.
+- [x] ~~Contact form key~~ done: the Web3Forms key is in `Contact.tsx`; every message is emailed to you.
 - [ ] Optional: headshot
 
 ## Deploy (when you're ready): GitHub → Cloudflare Pages

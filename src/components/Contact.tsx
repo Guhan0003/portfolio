@@ -7,9 +7,9 @@ const WHATSAPP = "918608708985"; // country code + number, no "+" or spaces
 const WA_TEXT = "Hi Guhan, let's discuss, let's meet, let's plan something together!";
 const WA_LINK = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(WA_TEXT)}`;
 
-// Free key from web3forms.com. Set PUBLIC_WEB3FORMS_KEY as a build variable.
-// If it's missing, the form falls back to opening the visitor's email app.
-const FORM_KEY = import.meta.env.PUBLIC_WEB3FORMS_KEY as string | undefined;
+// Web3Forms access key. It is designed to be public in front-end code and only lets
+// people send messages to my inbox. Restrict it to the site's domain in the Web3Forms dashboard.
+const FORM_KEY: string | undefined = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? "8654cc29-265d-4710-bae8-844f3d3f2b1e";
 
 const links = [
   { label: "GitHub", href: "https://github.com/Guhan0003" },
@@ -70,7 +70,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-ink px-6 pt-32 pb-10 text-paper md:px-12">
+    <section id="contact" className="relative overflow-hidden bg-ink px-6 pt-20 pb-8 text-paper md:px-12">
       {/* expanding pore */}
       <div aria-hidden className="pointer-events-none absolute -right-40 -bottom-40 h-[560px] w-[560px] rounded-full border border-paper/10">
         <div className="absolute inset-12 rounded-full border border-paper/10" />
@@ -84,11 +84,11 @@ export default function Contact() {
           <div>
             <Reveal>
               <p className="mb-6 font-mono text-xs tracking-[0.2em] text-signal uppercase">Plate V — Get in touch</p>
-              <h2 className="font-serif text-[clamp(3rem,7vw,6.5rem)] leading-[0.92] tracking-tight">
+              <h2 className="font-serif text-[clamp(2.1rem,4.2vw,3.5rem)] leading-[1.08] tracking-tight">
                 Have something to <em className="text-signal">build</em>? Let's open a pore.
               </h2>
               <p className="mt-8 max-w-lg text-lg text-paper/70">
-                Taking on freelance projects from January 2027. Tell me what you're making and I'll reply within a day.
+                Taking projects from January 2027. I reply within a day.
               </p>
             </Reveal>
 
@@ -110,8 +110,8 @@ export default function Contact() {
           {/* right: message form */}
           <Reveal delay={0.15}>
             <form onSubmit={submit} className="rounded-2xl border border-paper/15 bg-paper/[0.04] p-7 backdrop-blur-sm md:p-9">
-              <h3 className="font-serif text-3xl">Send me a message</h3>
-              <p className="mt-2 text-sm text-paper/60">It lands straight in my inbox, and I'll reply to the email you give.</p>
+              <h3 className="font-serif text-2xl">Send me a message</h3>
+              <p className="mt-2 text-sm text-paper/60">I'll reply to the email you give.</p>
 
               <div className="mt-8 space-y-6">
                 <label className="block">
@@ -152,7 +152,7 @@ export default function Contact() {
           </Reveal>
         </div>
 
-        <footer className="mt-28 flex flex-wrap items-center justify-between gap-4 border-t border-paper/15 pt-6 font-mono text-xs tracking-widest text-paper/50 uppercase">
+        <footer className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-paper/15 pt-6 font-mono text-xs tracking-widest text-paper/50 uppercase">
           <span>© 2026 Guhan S. — Hand-built with Astro, React &amp; Three.js</span>
           <div className="flex gap-6">
             {links.map((l) => (

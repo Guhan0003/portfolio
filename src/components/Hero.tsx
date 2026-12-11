@@ -24,10 +24,10 @@ function Copy({ xray }: { xray?: boolean }) {
   const cls = xray ? "" : "rise";
   return (
     <div className="max-w-2xl">
-      <p style={d(0)} className={`${cls} mb-8 font-mono text-xs tracking-[0.2em] uppercase ${xray ? "text-signal" : "text-mute"}`}>
+      <p style={d(0)} className={`${cls} mb-6 font-mono text-xs tracking-[0.2em] uppercase ${xray ? "text-signal" : "text-mute"}`}>
         {xray ? "Fig. 2 — Under the lens" : "Plate I — Guhan S., AI & full-stack engineer"}
       </p>
-      <h1 className="font-serif text-[clamp(3.2rem,8.2vw,7.6rem)] leading-[0.92] tracking-tight">
+      <h1 className="font-serif text-[clamp(2.2rem,5vw,4.4rem)] leading-[1.05] tracking-tight">
         {xray ? (
           <>
             <span style={d(1)} className={`${cls} block`}>FastAPI,</span>
@@ -36,20 +36,20 @@ function Copy({ xray }: { xray?: boolean }) {
           </>
         ) : (
           <>
-            <span style={d(1)} className={`${cls} block`}>I turn ideas</span>
-            <span style={d(2)} className={`${cls} block`}>into products</span>
+            <span style={d(1)} className={`${cls} block`}>I build AI &amp;</span>
+            <span style={d(2)} className={`${cls} block`}>web products</span>
             <span style={d(3)} className={`${cls} block`}>
-              that <em className="text-signal">actually</em> ship.
+              that <em className="text-signal">really</em> ship.
             </span>
           </>
         )}
       </h1>
-      <p style={d(4)} className={`${cls} mt-8 max-w-md text-lg leading-relaxed ${xray ? "text-paper/80" : "text-mute"}`}>
+      <p style={d(4)} className={`${cls} mt-6 max-w-md text-lg leading-relaxed ${xray ? "text-paper/80" : "text-mute"}`}>
         {xray
-          ? "Document extraction, LLM pipelines, checkout flows, CI/CD. The unglamorous parts that make it work."
-          : "Freelance AI/ML and full-stack engineer. Like a stoma, I take raw input and turn it into something that works."}
+          ? "Document extraction, LLM pipelines, checkout flows and CI/CD."
+          : "Freelance AI and full-stack engineer. I turn raw ideas into working products."}
       </p>
-      <div style={d(5)} className={`${cls} mt-10 flex flex-wrap items-center gap-4`}>
+      <div style={d(5)} className={`${cls} mt-8 flex flex-wrap items-center gap-4`}>
         <a href="#contact" className={`group inline-flex items-center gap-2 rounded-full px-7 py-3.5 font-medium transition ${xray ? "bg-paper text-ink" : "bg-ink text-paper hover:bg-signal"}`}>
           Start a project
           <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

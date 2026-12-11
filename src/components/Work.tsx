@@ -3,9 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 import { Counter, Reveal, SectionHead, ease } from "./ui";
 
 const stats = [
-  { to: 1000, suffix: "+", label: "automated tests gating every deploy" },
-  { to: 99, suffix: "%", label: "smaller product photos (7.5 MB → ~60 KB)" },
-  { to: 3, suffix: "", label: "sign-in paths: Google, one-time code, admin" },
+  { to: 1000, suffix: "+", label: "automated tests" },
+  { to: 99, suffix: "%", label: "smaller product photos" },
+  { to: 3, suffix: "", label: "ways to sign in" },
 ];
 
 const nodes = [
@@ -15,20 +15,20 @@ const nodes = [
 ];
 
 const built = [
-  ["Checkout you can trust", "PayU integration with SHA-512 response verification, webhooks and idempotent order creation, so a retried callback never double-charges or double-orders."],
-  ["Accounts without passwords", "Google sign-in plus one-time codes for customers, and a separate admin dashboard for managing plants and orders."],
-  ["Fast pages, tiny images", "An upload pipeline turns 7.5 MB photos into ~60 KB WebP files and strips location metadata before anything is stored."],
-  ["Ships safely", "GitHub Actions runs 1,000+ tests on every push and deploys the API only when they pass."],
+  ["Checkout you can trust", "PayU payments with signature checks and webhooks. A retry never double-orders."],
+  ["Accounts without passwords", "Google sign-in and one-time codes, plus an admin dashboard."],
+  ["Fast pages, tiny images", "7.5 MB photos become ~60 KB WebP, with location data stripped."],
+  ["Ships safely", "1,000+ tests run on every push, then the API deploys."],
 ];
 
 export default function Work() {
   return (
-    <section id="work" className="relative px-6 py-32 md:px-12">
+    <section id="work" className="relative px-6 py-20 md:px-12 md:py-24">
       <div className="mx-auto max-w-7xl">
         <SectionHead
           plate="Plate II — Case study"
           title={<>A real shop, <em className="text-leaf">solo-built</em> and live.</>}
-          kicker="StomatalWorld is a plant e-commerce site I designed, built and deployed end to end for my brother's business."
+          kicker="StomatalWorld: a plant shop I designed, built and deployed solo."
         />
 
         <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr]">
@@ -55,7 +55,7 @@ export default function Work() {
             <dl className="mt-10 grid grid-cols-3 gap-4 md:gap-6">
               {stats.map((s) => (
                 <div key={s.label} className="border-t border-ink pt-4">
-                  <dt className="font-serif text-4xl md:text-6xl"><Counter to={s.to} suffix={s.suffix} /></dt>
+                  <dt className="font-serif text-2xl md:text-5xl"><Counter to={s.to} suffix={s.suffix} /></dt>
                   <dd className="mt-2 text-xs leading-snug text-mute md:text-sm">{s.label}</dd>
                 </div>
               ))}
@@ -63,13 +63,13 @@ export default function Work() {
           </Reveal>
 
           {/* right: what was built */}
-          <div className="space-y-8">
+          <div className="space-y-6">
             {built.map(([h, p], i) => (
               <Reveal key={h} delay={i * 0.08}>
                 <div className="flex gap-5">
                   <span className="pt-1 font-mono text-xs text-signal">0{i + 1}</span>
                   <div>
-                    <h3 className="font-serif text-2xl">{h}</h3>
+                    <h3 className="font-serif text-xl">{h}</h3>
                     <p className="mt-2 leading-relaxed text-mute">{p}</p>
                   </div>
                 </div>
@@ -79,7 +79,7 @@ export default function Work() {
         </div>
 
         {/* architecture */}
-        <Reveal className="mt-24">
+        <Reveal className="mt-14">
           <p className="mb-6 font-mono text-xs tracking-[0.2em] text-mute uppercase">Fig. 3 — How it fits together</p>
           <div className="flex flex-col items-stretch gap-3 md:flex-row md:items-center">
             {nodes.map((n, i) => (
@@ -91,7 +91,7 @@ export default function Work() {
                   transition={{ delay: i * 0.2, duration: 0.7, ease }}
                   className="flex-1 rounded-xl border border-line bg-paper/60 px-5 py-4"
                 >
-                  <p className="font-serif text-2xl">{n.t}</p>
+                  <p className="font-serif text-xl">{n.t}</p>
                   <p className="font-mono text-xs tracking-wider text-mute uppercase">{n.s}</p>
                 </motion.div>
                 {i < nodes.length - 1 && (
@@ -109,21 +109,21 @@ export default function Work() {
           <p className="mt-4 font-mono text-xs tracking-wider text-mute uppercase">+ S3 for images · PayU for payments · GitHub Actions for CI/CD</p>
         </Reveal>
 
-        <Reveal className="mt-24">
+        <Reveal className="mt-14">
           <p className="mb-6 font-mono text-xs tracking-[0.2em] text-mute uppercase">Also built</p>
           <a href="https://github.com/Guhan0003/AI-Assist" target="_blank" rel="noreferrer" className="group grid gap-6 rounded-2xl border border-line bg-paper/60 p-8 transition hover:bg-paper md:grid-cols-[1fr_1.4fr] md:items-center">
             <div>
-              <h3 className="font-serif text-3xl">AI Assist</h3>
+              <h3 className="font-serif text-2xl">AI Assist</h3>
               <p className="mt-1 font-mono text-xs tracking-wider text-mute uppercase">Consistency system</p>
             </div>
             <div>
-              <p className="leading-relaxed text-mute">A developer productivity system with Telegram daily check-ins and scheduled reminders, a FastAPI backend that tracks streaks and activity in SQLite, and LLM feedback (Groq, OpenAI, Gemini) personalised to each day.</p>
+              <p className="leading-relaxed text-mute">Telegram daily check-ins, streak tracking and personalised AI feedback.</p>
               <p className="mt-4 inline-flex items-center gap-1 text-sm text-signal">View on GitHub <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></p>
             </div>
           </a>
         </Reveal>
 
-        <Reveal className="mt-14">
+        <Reveal className="mt-10">
           <a href="https://stomatalworld.app" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-ink px-7 py-3.5 text-paper transition hover:bg-signal">
             Visit the live site <ArrowUpRight className="h-4 w-4" />
           </a>
