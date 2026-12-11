@@ -48,7 +48,7 @@ Nothing here has been pushed or deployed.
    git push -u origin main
    ```
 2. **Cloudflare**: Workers & Pages → Create application → From Git repository → pick the repo.
-   - Project name: `portfolio` (must match `name` in `wrangler.jsonc`)
+   - Project name: `guhan-portfolio` (must match `name` in `wrangler.jsonc`)
    - Build command: `npm run build`
    - Deploy command: `npx wrangler deploy` (serves `dist/` as static assets via `wrangler.jsonc`)
    - Build variables: `NODE_VERSION=24`, and later `SITE_URL=https://<your-domain>`
