@@ -1,0 +1,51 @@
+---
+import "../styles/global.css";
+import Hero from "../components/Hero.tsx";
+import Work from "../components/Work.tsx";
+import Services from "../components/Services.tsx";
+import Experience from "../components/Experience.tsx";
+import Contact from "../components/Contact.tsx";
+import Nav from "../components/Nav.tsx";
+---
+
+<html lang="en" class="grain">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="canonical" href={Astro.url.href} />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="description" content="Guhan S: AI/ML and full-stack engineer available for freelance work. AI features, document extraction, e-commerce and cloud deployments." />
+		<meta name="theme-color" content="#ece6d6" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Guhan S · AI & Full-Stack Engineer" />
+		<meta property="og:description" content="I turn ideas into products that actually ship. Freelance AI/ML and full-stack engineering." />
+		<meta name="twitter:card" content="summary_large_image" />
+		<script type="application/ld+json" set:html={JSON.stringify({
+			"@context": "https://schema.org",
+			"@type": "Person",
+			name: "Guhan S",
+			jobTitle: "AI/ML and Full-Stack Engineer",
+			knowsAbout: ["Python", "FastAPI", "React", "PostgreSQL", "AWS", "LLM APIs"],
+		})} />
+		<title>Guhan S · AI & Full-Stack Engineer</title>
+	</head>
+	<body>
+		<Nav client:load />
+		<main id="top">
+			<Hero client:load />
+			<Work client:visible />
+			<Services client:visible />
+			<Experience client:visible />
+			<Contact client:visible />
+		</main>
+	</body>
+</html>
+
+<script>
+	import Lenis from "lenis";
+	if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+		const lenis = new Lenis({ anchors: true });
+		const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf); };
+		requestAnimationFrame(raf);
+	}
+</script>
