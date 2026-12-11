@@ -6,6 +6,7 @@ export default function Nav() {
         <a href="#work" className="transition hover:text-signal">Work</a>
         <a href="#services" className="transition hover:text-signal">Services</a>
         <a href="#experience" className="transition hover:text-signal">Experience</a>
+        <a href="#contact" className="transition hover:text-signal">Contact</a>
       </div>
       <a href="#contact" className="rounded-full bg-ink px-5 py-2 font-mono text-xs tracking-widest text-paper uppercase transition hover:bg-signal">
         Hire me
