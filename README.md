@@ -30,13 +30,13 @@ Needs Node 22.23+ (see `.nvmrc`).
 
 Search the code for `TODO`. Currently:
 
-- [ ] **Screenshot**: add a real StomatalWorld image (`Work.tsx`)
-- [ ] **GitHub / LinkedIn URLs**: `Contact.tsx`
+- [x] ~~Screenshot~~ done (`public/work/stomatalworld.jpg`)
+- [x] ~~GitHub / LinkedIn URLs~~ done
 - [ ] **Email**: switch to `hello@<your-domain>` after buying the domain (`Contact.tsx`)
-- [ ] **Elimai quote**: confirm with Elimai that the quote may be public before naming the signatory (`Experience.tsx`)
+- [x] ~~Elimai quote~~ approved by the CTO
 - [ ] **Domain**: update the fallback in `astro.config.mjs` and the sitemap line in `public/robots.txt`
 - [ ] **Social preview image**: add `public/og.png` (1200×630) and an `og:image` tag in `index.astro`
-- [ ] Optional: headshot, AI Assist project card, contact form (Web3Forms/Formspree key)
+- [ ] Optional: headshot, contact form (Web3Forms/Formspree key)
 
 ## Deploy (when you're ready): GitHub → Cloudflare Pages
 

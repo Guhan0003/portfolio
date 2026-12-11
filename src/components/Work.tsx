@@ -42,11 +42,14 @@ export default function Work() {
                 <span className="ml-3 flex-1 rounded bg-paper/10 px-3 py-1 font-mono text-xs text-paper/60">stomatalworld.app</span>
                 <ArrowUpRight className="h-4 w-4 text-paper/60 transition group-hover:text-signal" />
               </div>
-              {/* TODO: replace with real screenshot → public/work/stomatalworld.webp */}
-              <div className="relative flex aspect-[16/10] items-center justify-center bg-[radial-gradient(circle_at_30%_20%,#2f6b3a_0%,transparent_55%),radial-gradient(circle_at_80%_80%,#ff4d2e55_0%,transparent_50%)]">
-                <p className="font-serif text-5xl text-paper md:text-6xl">Stomatal<em>World</em></p>
-                <span className="absolute right-4 bottom-4 rounded-full border border-paper/30 px-3 py-1 font-mono text-[10px] tracking-widest text-paper/70 uppercase">Screenshot placeholder</span>
-              </div>
+              <img
+                src="/work/stomatalworld.jpg"
+                alt="StomatalWorld homepage showing a grid of Philodendron plants with prices"
+                width={1800}
+                height={1125}
+                loading="lazy"
+                className="block aspect-[16/10] w-full object-cover object-top"
+              />
             </a>
 
             <dl className="mt-10 grid grid-cols-3 gap-4 md:gap-6">
@@ -104,6 +107,20 @@ export default function Work() {
             ))}
           </div>
           <p className="mt-4 font-mono text-xs tracking-wider text-mute uppercase">+ S3 for images · PayU for payments · GitHub Actions for CI/CD</p>
+        </Reveal>
+
+        <Reveal className="mt-24">
+          <p className="mb-6 font-mono text-xs tracking-[0.2em] text-mute uppercase">Also built</p>
+          <a href="https://github.com/Guhan0003/AI-Assist" target="_blank" rel="noreferrer" className="group grid gap-6 rounded-2xl border border-line bg-paper/60 p-8 transition hover:bg-paper md:grid-cols-[1fr_1.4fr] md:items-center">
+            <div>
+              <h3 className="font-serif text-3xl">AI Assist</h3>
+              <p className="mt-1 font-mono text-xs tracking-wider text-mute uppercase">Consistency system</p>
+            </div>
+            <div>
+              <p className="leading-relaxed text-mute">A developer productivity system with Telegram daily check-ins and scheduled reminders, a FastAPI backend that tracks streaks and activity in SQLite, and LLM feedback (Groq, OpenAI, Gemini) personalised to each day.</p>
+              <p className="mt-4 inline-flex items-center gap-1 text-sm text-signal">View on GitHub <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></p>
+            </div>
+          </a>
         </Reveal>
 
         <Reveal className="mt-14">

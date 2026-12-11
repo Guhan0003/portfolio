@@ -50,9 +50,8 @@ export default function Experience() {
                 “A meaningful contribution to our AI Email Agents initiative… His progression from internship to a PPO reflected the strength of his learning trajectory.”
               </p>
               <footer className="mt-6 font-mono text-xs tracking-widest text-mute uppercase">
-                Co-Founder &amp; CTO, Elimai.ai
+                Venkatachalam Seviappan · Co-Founder &amp; CTO, Elimai.ai
               </footer>
-              {/* TODO: confirm with Elimai before naming the signatory publicly */}
             </blockquote>
           </Reveal>
 

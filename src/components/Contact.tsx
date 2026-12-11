@@ -4,8 +4,8 @@ import { Reveal } from "./ui";
 
 const EMAIL = "guhan0003@gmail.com"; // TODO: switch to hello@<your-domain> once the domain is bought
 const links = [
-  { label: "GitHub", href: "#" },   // TODO: real URL
-  { label: "LinkedIn", href: "#" }, // TODO: real URL
+  { label: "GitHub", href: "https://github.com/Guhan0003" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/guhan0003/" },
 ];
 
 export default function Contact() {
@@ -50,7 +50,7 @@ export default function Contact() {
           <span>© 2026 Guhan S. — Hand-built with Astro, React &amp; Three.js</span>
           <div className="flex gap-6">
             {links.map((l) => (
-              <a key={l.label} href={l.href} className="transition hover:text-signal">{l.label}</a>
+              <a key={l.label} href={l.href} target="_blank" rel="noreferrer" className="transition hover:text-signal">{l.label}</a>
             ))}
           </div>
         </footer>
