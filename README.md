@@ -47,14 +47,14 @@ Nothing here has been pushed or deployed.
    git remote add origin git@github.com:<you>/portfolio.git
    git push -u origin main
    ```
-2. **Cloudflare Pages**: Workers & Pages → Create → Pages → Connect to Git → pick the repo.
-   - Framework preset: **Astro**
+2. **Cloudflare**: Workers & Pages → Create application → From Git repository → pick the repo.
+   - Project name: `portfolio` (must match `name` in `wrangler.jsonc`)
    - Build command: `npm run build`
-   - Output directory: `dist`
-   - Environment variables: `NODE_VERSION=24`, and `SITE_URL=https://<your-domain>`
+   - Deploy command: `npx wrangler deploy` (serves `dist/` as static assets via `wrangler.jsonc`)
+   - Build variables: `NODE_VERSION=24`, and later `SITE_URL=https://<your-domain>`
 3. **Domain**: buy it at Cloudflare Registrar (or Porkbun), then in the Pages project → Custom domains → add it. HTTPS is automatic.
 4. **Email**: Cloudflare → Email Routing → forward `hello@<your-domain>` to your Gmail.
 
 Every `git push` to `main` redeploys; other branches get preview URLs.
 
-`public/_headers` sets security headers and long-term caching for built assets; Cloudflare Pages reads it automatically.
+`public/_headers` sets security headers and long-term caching for built assets; Cloudflare reads it automatically.
